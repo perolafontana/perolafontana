@@ -1,4 +1,4 @@
-## Hi there 👋
+## Olá, tudo bem? Meu nome é Pérola e atualmente eu estou no 2° ano do EM em Técnico em Desenvolvimento de Sistemas
 
 <!--
 **perolafontana/perolafontana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
